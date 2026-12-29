@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "why-reachability-beats-raw-cves",
+    "file": "why-reachability-beats-raw-cves.md",
+    "title": "Why Reachability Is the Evidence, Not the Product",
+    "date": "2026-12-28",
+    "readTime": "4 min read",
+    "tag": "Reachability",
+    "accent": "green",
+    "excerpt": "Most SCA tools stop at listing vulnerable JARs in your pom.xml. Here is why pairing call-graph evidence with upgrade friction changes how teams ship."
+  },
+  {
+    "slug": "two-axis-risk-vs-friction-matrix",
+    "file": "two-axis-risk-vs-friction-matrix.md",
+    "title": "Scoring Upgrade Decisions: Risk vs. Friction",
+    "date": "2026-12-22",
+    "readTime": "5 min read",
+    "tag": "AppSec",
+    "accent": "red",
+    "excerpt": "Collapsing CVSS, reachability, and breaking-change effort into one black-box number hides trade-offs. Split them into two clear axes instead."
+  },
+  {
+    "slug": "spring-boot-entry-point-scanning",
+    "file": "spring-boot-entry-point-scanning.md",
+    "title": "Mapping Spring Boot Entry Points for Bytecode Analysis",
+    "date": "2026-12-15",
+    "readTime": "6 min read",
+    "tag": "Spring Boot",
+    "accent": "green",
+    "excerpt": "Generic Java call graphs miss dependency injection and Spring annotations. Here is how to seed your entry-point detector before running SootUp."
+  }
+]
