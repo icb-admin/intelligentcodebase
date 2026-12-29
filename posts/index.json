@@ -28,5 +28,15 @@
     "tag": "Spring Boot",
     "accent": "green",
     "excerpt": "Generic Java call graphs miss dependency injection and Spring annotations. Here is how to seed your entry-point detector before running SootUp."
+  },
+  {
+    "slug": "spring-boot-http-query",
+    "file": "spring-boot-http-query.md",
+    "title": "HTTP Query method in Spring Boot",
+    "date": "2026-12-29",
+    "readTime": "10 min read",
+    "tag": "Spring Boot",
+    "accent": "red",
+    "excerpt": "How to use HTTP Query Method in Spring Boot."
   }
 ]
